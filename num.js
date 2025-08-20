@@ -23,6 +23,7 @@
 // a.student="yashu"
 // a.number="12345"
 // console.log(a);
+// .......................................
 
 // 2.using new keyword
 // let b=new Object();
@@ -32,6 +33,7 @@
 //     b.number="12346"
 // }
 // console.log(b);
+// .................................
 
 // 3.by using constructor function
 // function Sbp(y, x, z) {
@@ -42,16 +44,18 @@
 
 // let sbp = new Sbp("yashu", "shravanabelagola", 573135);
 // console.log(sbp);
+// ...................................
 
 
 // 4.using class constructor
-class student{
-    constructor(x,y,z)
-    {
-        this.name = x;
-        this.city = y;
-        this.number = z;
-    }
-}
-let a1=new student("rayaru", "mantralaya", 1432);
-console.log(a1);
+// class student{
+//     constructor(x,y,z)
+//     {
+//         this.name = x;
+//         this.city = y;
+//         this.number = z;
+//     }
+// }
+// let a1=new student("rayaru", "mantralaya", 1432);
+// console.log(a1);
+
